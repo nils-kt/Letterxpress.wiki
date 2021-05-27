@@ -10,7 +10,7 @@ _Tip: Don't forget to [create an extra account](https://sandbox.letterxpress.de/
 var library = new Library("username", "key", true);
 ```  
 
-Okay, nice. For testing, we read out our balance:
+Okay, nice. For testing, we read out balance:
 ```cs
 var balance = await library.Pricing.GetBalanceAsync();
 Console.WriteLine($"Your balance: {balance:C}");
