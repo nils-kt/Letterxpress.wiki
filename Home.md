@@ -1,2 +1,2 @@
-Welcome to the Letterxpress wiki!
+Welcome to the Letterxpress wiki!  
 Are you using this library for the first time? Then we recommend you to read the chapter ["Quick Start"](https://github.com/codeastronauts/Letterxpress/wiki/Quick-Start).
